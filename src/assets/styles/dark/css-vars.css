@@ -1,0 +1,60 @@
+html.dark {
+  /* 自定义深色背景颜色 */
+  --el-bg-color: #000000 !important;
+}
+
+:root {
+  /* 取消导航栏激活背景色 */
+  --el-menu-hover-bg-color: none !important;
+
+  --el-menu-active-color: none !important;
+}
+
+#app .is-active {
+  --el-menu-active-color: #A01FFF !important;
+  font-weight: bold;
+}
+
+#app .nav-logo-container {
+  --el-menu-active-color: #FFFFFF !important;
+}
+
+/* 强制去掉激活项的下划线 */
+.el-menu-item {
+  border-bottom: none !important;
+}
+
+.el-menu--horizontal.el-menu {
+  border-bottom: none !important;
+}
+
+.nav-logo-container {
+  --el-menu-active-color: #ffffff !important;
+}
+
+/* 菜单弹窗增加样式 */
+.drawer-menu-container .is-active {
+  background-color: #ffffff1a;
+  border-radius: 4px;
+}
+
+.el-drawer__close-btn:focus i,
+.el-drawer__close-btn:hover i {
+  color: inherit;
+}
+
+#app .el-overlay {
+  transition: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+#app .no-animation-drawer {
+  transition: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+.development-container .el-progress-bar__outer{
+  background-color: rgba(255, 255, 255, 0.15) !important;
+}
